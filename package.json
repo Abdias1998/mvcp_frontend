@@ -17,7 +17,7 @@
     "jspdf": "2.5.1",
     "html2canvas": "1.4.1",
     "class-validator": "^0.14.2",
-    "mongoose": "^8.19.1",
+    "mongoose": "^8.24.12",
     "@nestjs/common": "^11.1.6",
     "@nestjs/core": "^11.1.6",
     "class-transformer": "^0.5.1",
